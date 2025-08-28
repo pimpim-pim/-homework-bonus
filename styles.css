@@ -1,0 +1,58 @@
+*{
+    box-sizing: border-box;
+}
+/* ได้การ์ดป่าวมา*/
+.card {
+  width: 200px;
+  height: 260px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  position: relative;
+}
+
+/*ปรับขนาดภาพให้เล็กลงเข้ากรอบการ์ด*/
+.card img{
+  width: 100%;
+}
+
+/*ได้Xมาและทำสีเงา*/
+.card::before {
+  content: 'x';
+  position: absolute;
+  font-size: 1.3rem;
+  top: -4px;
+  left: 4px;
+  color: #aaa;
+  text-shadow: 2px 2px 4px silver;
+}
+
+/*ได้เลข9มาและวงกลมสีแดงอยู่ในกรอบรูป*/
+.card::after{
+  content: '9';
+  position: absolute;
+  font-size: 1.3rem;
+  top: -8px;
+  right: -10px;
+  background-color: red;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: whitesmoke;
+}
+
+/*ได้เส้นขีดมาตรงใต้รูป*/
+.card img {
+  border-bottom: 1px solid #ddd;
+}
+
+/*ได้ขนาดตัวหนังสือและจัดกึ่งกลางให้อยู่ในกรอปรูป*/
+.card h4 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  top: -4px;
+}
